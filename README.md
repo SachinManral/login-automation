@@ -35,16 +35,16 @@ It follows the **Page Object Model (POM)** design pattern to separate page inter
 
 ## Tech Stack
 
-| Technology         | Purpose                         |
-| ------------------ | ------------------------------- |
-| Java 21            | Programming language            |
-| Maven              | Build and dependency management |
-| Selenium WebDriver | Browser automation              |
-| Cucumber           | Behaviour-Driven Development    |
-| Gherkin            | Writing test scenarios          |
-| JUnit 4            | Test execution and assertions   |
-| Jackson            | Cucumber report serialization   |
-| Chrome             | Browser under test              |
+| Technology | Purpose |
+|---|---|
+| Java 21 | Programming language |
+| Maven | Build and dependency management |
+| Selenium WebDriver | Browser automation |
+| Cucumber | Behaviour-Driven Development |
+| Gherkin | Writing test scenarios |
+| JUnit 4 | Test execution and assertions |
+| Jackson | Cucumber report serialization |
+| Chrome | Browser under test |
 
 ---
 
@@ -84,14 +84,14 @@ login-automation/
 
 ### Package Responsibilities
 
-| Package / Class   | Responsibility                                        |
-| ----------------- | ----------------------------------------------------- |
-| `driver`          | WebDriver initialization and browser management       |
-| `hooks`           | Browser setup and teardown before and after scenarios |
-| `pages`           | Web elements, locators, and page interactions         |
-| `stepdefinitions` | Java implementation of Gherkin steps                  |
-| `runner`          | Cucumber execution configuration                      |
-| `features`        | Login test scenarios written in Gherkin               |
+| Package / Class | Responsibility |
+|---|---|
+| `driver` | WebDriver initialization and browser management |
+| `hooks` | Browser setup and teardown before and after scenarios |
+| `pages` | Web elements, locators, and page interactions |
+| `stepdefinitions` | Java implementation of Gherkin steps |
+| `runner` | Cucumber execution configuration |
+| `features` | Login test scenarios written in Gherkin |
 
 ---
 
@@ -103,10 +103,10 @@ SauceDemo is a demo web application used for practising and demonstrating web au
 
 ### Test Credentials
 
-| Credential | Value           |
-| ---------- | --------------- |
-| Username   | `standard_user` |
-| Password   | `secret_sauce`  |
+| Credential | Value |
+|---|---|
+| Username | `standard_user` |
+| Password | `secret_sauce` |
 
 These are publicly provided demo credentials, not personal account credentials.
 
@@ -159,13 +159,13 @@ Make sure the following tools are installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/SachinManral/login-automation.git
+git clone https://github.com/YOUR-USERNAME/maven-cucumber-login-automation.git
 ```
 
 Navigate to the project:
 
 ```bash
-cd login-automation
+cd maven-cucumber-login-automation
 ```
 
 ### 2. Import into Eclipse
@@ -221,13 +221,13 @@ The generated `target/` directory is excluded from Git through `.gitignore`.
 
 The initial login automation run completed successfully.
 
-| Test Metric      | Result |
-| ---------------- | ------ |
-| Total scenarios  | 2      |
-| Passed scenarios | 2      |
-| Failed scenarios | 0      |
-| Passed steps     | 6      |
-| Failed steps     | 0      |
+| Test Metric | Result |
+|---|---:|
+| Total scenarios | 2 |
+| Passed scenarios | 2 |
+| Failed scenarios | 0 |
+| Passed steps | 6 |
+| Failed steps | 0 |
 
 Both valid and invalid login scenarios were verified successfully.
 
